@@ -1,1 +1,0 @@
-{"version":2,"defects":[],"times":{"AgendaTest::testAddContact":0.013,"AgendaTest::testFindContactThatExists":0.004,"AgendaTest::testFindContactThatDoesNotExist":0,"AgendaTest::testRemoveContactThatExists":0.001,"AgendaTest::testRemoveContactThatDoesNotExist":0.001,"AgendaTest::testEmptyAgenda":0.001,"ContactTest::testCreateContact":0.001,"ContactTest::testShowContact":0.001}}
